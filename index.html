@@ -141,6 +141,7 @@ We systematically compare these systems using a framework of 22 features coverin
     </p>
   <div>
 
+
 <table>
   <thead>
     <tr>
@@ -157,22 +158,20 @@ We systematically compare these systems using a framework of 22 features coverin
       <th>HM</th>
     </tr>
   </thead>
-
   <tbody>
     <tr>
       <td>1</td>
       <td><strong>prismAId</strong></td>
       <td>SLR</td>
       <td>Review protocol, criteria, literature, questions, and LLM settings</td>
-      <td>User literature(Zotero/URLs)</td>
+      <td>User literature (Zotero/URLs)</td>
       <td>Screening results and structured extraction (CSV/JSON)</td>
       <td>Y</td>
       <td>Model-agnostic: OpenAI, Google, Anthropic, Cohere, DeepSeek, Perplexity, and others</td>
-      <td>Prompting; optional CoT</td>
+      <td>Prompting; optional Chain-of-Thought (CoT)</td>
       <td>NA</td>
       <td>NA</td>
     </tr>
-
     <tr>
       <td>2</td>
       <td><strong>LLAssist</strong></td>
@@ -182,11 +181,10 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Extracted information and relevance scores (JSON/CSV)</td>
       <td>N</td>
       <td>Gemma 2, GPT-3.5 Turbo, GPT-4, OpenAI embeddings</td>
-      <td>Prompt-based relevance assessment</td>
+      <td>Chain-of-Thought (CoT) prompting on 2 steps (Key semantics extraction, Filtering and self-consistency)</td>
       <td>NA</td>
       <td>NA</td>
     </tr>
-
     <tr>
       <td>3</td>
       <td><strong>SLR-auto</strong></td>
@@ -200,7 +198,6 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>NA</td>
       <td>NA</td>
     </tr>
-
     <tr>
       <td>4</td>
       <td><strong>PROMPTHEUS</strong></td>
@@ -210,11 +207,10 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Summaries, screening reports, topic reports, BibTeX, and LaTeX SLR</td>
       <td>N</td>
       <td>GPT-3.5 Turbo, GPT-4o, T5</td>
-      <td>LLM generation with deterministic NLP</td>
+      <td>Semantic relevance assessment and topic-level synthesis</td>
       <td>NA</td>
       <td>NA</td>
     </tr>
-
     <tr>
       <td>5</td>
       <td><strong>LLMSurver</strong></td>
@@ -228,7 +224,6 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>NA</td>
       <td>NA</td>
     </tr>
-
     <tr>
       <td>6</td>
       <td><strong>LitLLM</strong></td>
@@ -238,11 +233,10 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Literature review or related-work section with citations</td>
       <td>Y</td>
       <td>OpenAI-compatible models; GPT-4, GPT-4o, Llama</td>
-      <td>Plan-based RAG with attribution reranking</td>
+      <td>Plan-based generation with attribution reranking</td>
       <td>Y</td>
       <td>Y</td>
     </tr>
-
     <tr>
       <td>7</td>
       <td><strong>Valsci</strong></td>
@@ -252,11 +246,10 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Claim-verification report with confidence, evidence, and citations</td>
       <td>Y</td>
       <td>OpenAI-compatible and local models</td>
-      <td>RAG, bibliometric evidence scoring, guided CoT</td>
+      <td>Bibliometric evidence scoring, guided CoT</td>
       <td>Y</td>
       <td>Y</td>
     </tr>
-
     <tr>
       <td>8</td>
       <td><strong>SciSage</strong></td>
@@ -270,7 +263,6 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Y</td>
       <td>Y</td>
     </tr>
-
     <tr>
       <td>9</td>
       <td><strong>OpenScholar</strong></td>
@@ -280,11 +272,10 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Citation-backed scientific answers and literature synthesis</td>
       <td>Y</td>
       <td>OpenScholar-8B (Llama 3.1 8B), GPT-4o</td>
-      <td>RAG, reranking, self-reflection</td>
+      <td>Evidence reranking, self-feedback, and iterative evidence synthesis</td>
       <td>NA</td>
       <td>Y</td>
     </tr>
-
     <tr>
       <td>10</td>
       <td><strong>ARISE</strong></td>
@@ -298,7 +289,6 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>NA</td>
       <td>Y</td>
     </tr>
-
     <tr>
       <td>11</td>
       <td><strong>AutoSurvey</strong></td>
@@ -312,7 +302,6 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>NA</td>
       <td>Y</td>
     </tr>
-
     <tr>
       <td>12</td>
       <td><strong>auto_research</strong></td>
@@ -322,11 +311,10 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>IEEE-formatted survey (LaTeX, BibTeX, figures)</td>
       <td>Y</td>
       <td>GPT-4.1; configurable OpenAI, Ollama, and OpenRouter providers</td>
-      <td>RAG, structured planning, iterative refinement</td>
+      <td>Structured planning, iterative refinement</td>
       <td>NA</td>
       <td>Y</td>
     </tr>
-
     <tr>
       <td>13</td>
       <td><strong>SurveyX</strong></td>
@@ -336,11 +324,10 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Academic survey (LaTeX/PDF)</td>
       <td>Y</td>
       <td>GPT-4o</td>
-      <td>Sequential RAG pipeline with iterative refinement</td>
+      <td>Evidence evaluation, cross-paper comparison, and synthesis</td>
       <td>NA</td>
       <td>Y</td>
     </tr>
-
     <tr>
       <td>14</td>
       <td><strong>SurveyForge</strong></td>
@@ -354,7 +341,6 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Y</td>
       <td>Y</td>
     </tr>
-
     <tr>
       <td>15</td>
       <td><strong>SurveyGen</strong></td>
@@ -364,11 +350,10 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Scientific survey</td>
       <td>Y</td>
       <td>OpenAI, Gemini, Claude</td>
-      <td>Quality-aware RAG and outline-guided generation</td>
+      <td>Quality-aware source selection</td>
       <td>Y</td>
       <td>Y</td>
     </tr>
-
     <tr>
       <td>16</td>
       <td><strong>AutoReviewGen</strong></td>
@@ -382,7 +367,6 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>NA</td>
       <td>Y</td>
     </tr>
-
     <tr>
       <td>17</td>
       <td><strong>InteractiveSurvey</strong></td>
@@ -392,11 +376,10 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Multimodal survey (PDF/Markdown/LaTeX)</td>
       <td>Y</td>
       <td>Configurable OpenAI-compatible models (e.g., GPT-4o)</td>
-      <td>RAG, hierarchical outlining, interactive refinement</td>
+      <td>Hierarchical outlining, interactive refinement</td>
       <td>NA</td>
       <td>Y</td>
     </tr>
-
     <tr>
       <td>18</td>
       <td><strong>SurveyGen-I</strong></td>
@@ -410,7 +393,6 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Y</td>
       <td>Y</td>
     </tr>
-
     <tr>
       <td>19</td>
       <td><strong>ReviewCopilot</strong></td>
@@ -420,13 +402,12 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Include/exclude decisions with explanations</td>
       <td>N</td>
       <td>GPT-4.1-mini (abstract screening), GPT-4 Turbo (full-text screening)</td>
-      <td>PICOS-based rule-guided reasoning</td>
+      <td>PICOS-based rule-guided screening and eligibility assessment</td>
       <td>NA</td>
       <td>NA</td>
     </tr>
   </tbody>
 </table>
-
   </div>
 
   <a href="#intro" class="btn btn-primary mt-5" role="button">Go up</a>
