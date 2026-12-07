@@ -209,7 +209,7 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>GPT-3.5 Turbo, GPT-4o, T5</td>
       <td>Semantic relevance assessment and topic-level synthesis</td>
       <td>N</td>
-      <td>NA</td>
+      <td>N: Explicitly lacks hallucination detection, citation verification, source-consistency checking, critic-agent evaluation, and correction mechanisms.</td>
     </tr>
     <tr>
       <td>5</td>
@@ -222,7 +222,7 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Llama 3.1, DeepSeek R1, Qwen3, Claude Sonnet, Gemini 2.5, GPT-5 family</td>
       <td>Multi-LLM consensus voting</td>
       <td>N</td>
-      <td>NA</td>
+      <td>N: Uses multi-LLM consensus voting but does not implement explicit verification of claims or citations against original source evidence.</td>
     </tr>
     <tr>
       <td>6</td>
@@ -235,7 +235,7 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>OpenAI-compatible models; GPT-4, GPT-4o, Llama</td>
       <td>Plan-based generation with attribution reranking</td>
       <td>N</td>
-      <td>Y</td>
+      <td>Y: Implements referenced-content verification and attribution-based reranking to improve reference accuracy and source attribution.</td>
     </tr>
     <tr>
       <td>7</td>
@@ -248,7 +248,7 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>OpenAI-compatible and local models</td>
       <td>Bibliometric evidence scoring, guided CoT</td>
       <td>Y: Explicitly uses citation counts to assess source influence and rank evidence</td>
-      <td>Y</td>
+      <td>Y: Explicitly verifies claims against retrieved evidence and provides supporting/refuting evidence, confidence ratings, and citations.</td>
     </tr>
     <tr>
       <td>8</td>
@@ -261,7 +261,7 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>GPT-4, GPT-4o-mini, Qwen3-32B, local models</td>
       <td>Hierarchical multi-agent reasoning and iterative refinement</td>
       <td>N</td>
-      <td>Y</td>
+      <td>Y: Its hierarchical Reflector verifies evidential support and triggers regeneration when deficiencies are detected.</td>
     </tr>
     <tr>
       <td>9</td>
@@ -274,7 +274,7 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>OpenScholar-8B (Llama 3.1 8B), GPT-4o</td>
       <td>Evidence reranking, self-feedback, and iterative evidence synthesis</td>
       <td>N</td>
-      <td>Y</td>
+      <td>P: Uses retrieval-grounded generation and self-reflective feedback, but no explicit operational claim-to-source verification is described.</td>
     </tr>
     <tr>
       <td>10</td>
@@ -287,7 +287,7 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>GPT-4.1, GPT-4.1 mini, Gemini 2.5 Pro, Claude 3.7 Sonnet</td>
       <td>Iterative multi-agent retrieval, drafting, editing, and rubric-based review</td>
       <td>N</td>
-      <td>Y</td>
+      <td>P: Uses citation-grounded knowledge, citation-preserving checks, and traceability, but explicit claim-to-source verification is not established.</td>
     </tr>
     <tr>
       <td>11</td>
@@ -300,7 +300,7 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>GPT-4, Claude 3 Haiku, Gemini 1.5 Pro</td>
       <td>Parallel generation with iterative reflection and revision</td>
       <td>N</td>
-      <td>Y</td>
+      <td>P: Uses retrieval grounding and iterative refinement, but evaluating citation support does not establish operational claim verification and correction.</td>
     </tr>
     <tr>
       <td>12</td>
@@ -313,7 +313,7 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>GPT-4.1; configurable OpenAI, Ollama, and OpenRouter providers</td>
       <td>Structured planning, iterative refinement</td>
       <td>N</td>
-      <td>Y</td>
+      <td>Y: Implements citation-validation routines and contextual grounding to reduce hallucinations.</td>
     </tr>
     <tr>
       <td>13</td>
@@ -326,7 +326,7 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>GPT-4o</td>
       <td>Evidence evaluation, cross-paper comparison, and synthesis</td>
       <td>N</td>
-      <td>Y</td>
+      <td>Y: Rewrites generated paragraphs using retrieved evidence, removes irrelevant citations, and adds relevant ones, providing evidence-based correction.</td>
     </tr>
     <tr>
       <td>14</td>
@@ -339,7 +339,7 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Claude 3 Haiku, Claude 3.5 Sonnet, GPT-4o, GPT-4o-mini, DeepSeek-v3</td>
       <td>Heuristic outlining, memory-based retrieval, parallel generation, refinement</td>
       <td>Y: Uses citation impact to rerank retrieved papers and prioritise influential publications</td>
-      <td>Y</td>
+      <td>Y: Implements reference checking, verification, and refinement mechanisms to improve content and citation accuracy.</td>
     </tr>
     <tr>
       <td>15</td>
@@ -352,7 +352,7 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>OpenAI, Gemini, Claude</td>
       <td>Quality-aware source selection</td>
       <td>Y: Explicitly exploits citation relationships and bibliometric indicators to discover and prioritise relevant literature</td>
-      <td>Y</td>
+      <td>P: Uses evidence-grounded generation with quality-filtered references, but does not describe explicit claim-to-source verification or correction.</td>
     </tr>
     <tr>
       <td>16</td>
@@ -365,7 +365,7 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Claude 2 (generation); Claude 3.5 Sonnet, Qwen2, and OpenAI-compatible models (evaluation)</td>
       <td>Sequential extraction and hierarchical review composition</td>
       <td>N</td>
-      <td>Y</td>
+      <td>Y: Implements automated verification, evidence grounding, and citation-integrity checking to reduce hallucinations.</td>
     </tr>
     <tr>
       <td>17</td>
@@ -378,7 +378,7 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>Configurable OpenAI-compatible models (e.g., GPT-4o)</td>
       <td>Hierarchical outlining, interactive refinement</td>
       <td>N</td>
-      <td>Y</td>
+      <td>P: Grounds generated sections in retrieved document chunks and matches citations semantically, but does not establish that cited sources support generated claims.</td>
     </tr>
     <tr>
       <td>18</td>
@@ -391,7 +391,7 @@ We systematically compare these systems using a framework of 22 features coverin
       <td>GPT-4o-mini; configurable OpenAI-compatible models</td>
       <td>Coarse-to-fine retrieval, adaptive planning, memory-guided writing, refinement</td>
       <td>Y: Uses citation relationships to recover foundational references and expand the literature used for survey generation.</td>
-      <td>Y</td>
+      <td>P: Uses adaptive retrieval and citation tracing to improve evidence availability, but does not explicitly verify claim-to-source support.</td>
     </tr>
     <tr>
       <td>19</td>
