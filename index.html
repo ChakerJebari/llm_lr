@@ -695,28 +695,27 @@ We systematically compare these systems using a framework of 22 features coverin
     </tr>
   </thead>
   <tbody>
-    <tr><td>1</td><td><strong>prismAId</strong></td><td>SLR</td><td>Web, CLI, MCP agent</td><td>SLR researchers</td><td>Cross-domain</td><td>Moderate</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>2</td><td><strong>LLAssist</strong></td><td>LDS</td><td>Web, CLI</td><td>LDS researchers</td><td>Cross-domain</td><td>Moderate</td><td>Yes</td><td>Partial</td></tr>
-    <tr><td>3</td><td><strong>SLR-auto</strong></td><td>SLR</td><td>Web GUI</td><td>SLR researchers</td><td>Cross-domain</td><td>Difficult</td><td>Partial</td><td>Partial</td></tr>
-    <tr><td>4</td><td><strong>PROMPTHEUS</strong></td><td>SLR</td><td>CLI</td><td>SLR researchers</td><td>Cross-domain</td><td>Difficult</td><td>Yes</td><td>Partial</td></tr>
-    <tr><td>5</td><td><strong>LLMSurver</strong></td><td>SLR</td><td>Web, visual analytics</td><td>SLR researchers</td><td>Cross-domain</td><td>Moderate</td><td>Partial</td><td>Partial</td></tr>
-    <tr><td>6</td><td><strong>LitLLM</strong></td><td>RG</td><td>Interactive web</td><td>Researchers</td><td>Cross-domain</td><td>Easy</td><td>Partial</td><td>Partial</td></tr>
-    <tr><td>7</td><td><strong>Valsci</strong></td><td>LDS</td><td>Interactive web</td><td>Researchers</td><td>Cross-domain, tested in biomedicine</td><td>Moderate</td><td>No</td><td>Yes</td></tr>
-    <tr><td>8</td><td><strong>SciSage</strong></td><td>RG</td><td>Web, local demo</td><td>Researchers</td><td>Cross-domain, tested in CS</td><td>Moderate</td><td>Partial</td><td>Partial</td></tr>
-    <tr><td>9</td><td><strong>OpenScholar</strong></td><td>LDS</td><td>Web, public demo</td><td>Researchers / scientists</td><td>Cross-domain</td><td>Easy</td><td>Partial</td><td>Partial</td></tr>
+    <tr><td>1</td><td><strong>prismAId</strong></td><td>SLR</td><td>Web, CLI, MCP agent</td><td>SLR researchers</td><td>Cross-domain</td><td>Moderate</td><td>Yes</td><td>Partial</td></tr>
+    <tr><td>2</td><td><strong>LLAssist</strong></td><td>LDS</td><td>Web, CLI</td><td>LDS researchers</td><td>Cross-domain</td><td>Moderate</td><td>No</td><td>No</td></tr>
+    <tr><td>3</td><td><strong>SLR-auto</strong></td><td>SLR</td><td>Web GUI</td><td>SLR researchers</td><td>Cross-domain</td><td>Difficult</td><td>No</td><td>No</td></tr>
+    <tr><td>4</td><td><strong>PROMPTHEUS</strong></td><td>SLR</td><td>CLI</td><td>SLR researchers</td><td>Cross-domain</td><td>Difficult</td><td>No</td><td>No</td></tr>
+    <tr><td>5</td><td><strong>LLMSurver</strong></td><td>SLR</td><td>Web, visual analytics</td><td>SLR researchers</td><td>Cross-domain</td><td>Moderate</td><td>Yes</td><td>No</td></tr>
+    <tr><td>6</td><td><strong>LitLLM</strong></td><td>RG</td><td>Interactive web</td><td>Researchers</td><td>Cross-domain</td><td>Easy</td><td>Yes</td><td>Partial</td></tr>
+    <tr><td>7</td><td><strong>Valsci</strong></td><td>LDS</td><td>Interactive web</td><td>Researchers</td><td>Cross-domain, tested in biomedicine</td><td>Moderate</td><td>Partial</td><td>Partial</td></tr>
+    <tr><td>8</td><td><strong>SciSage</strong></td><td>RG</td><td>Web, local demo</td><td>Researchers</td><td>Cross-domain, tested in CS</td><td>Moderate</td><td>Partial</td><td>No</td></tr>
+    <tr><td>9</td><td><strong>OpenScholar</strong></td><td>LDS</td><td>Web, public demo</td><td>Researchers / scientists</td><td>Cross-domain</td><td>Easy</td><td>No</td><td>Partial</td></tr>
     <tr><td>10</td><td><strong>ARISE</strong></td><td>RG</td><td>CLI, code pipeline</td><td>Researchers / authors</td><td>Cross-domain</td><td>Difficult</td><td>Partial</td><td>Partial</td></tr>
-    <tr><td>11</td><td><strong>AutoSurvey</strong></td><td>RG</td><td>Python CLI</td><td>Researchers / authors</td><td>CS</td><td>Difficult</td><td>Partial</td><td>Partial</td></tr>
-    <tr><td>12</td><td><strong>auto_research</strong></td><td>RG</td><td>Python CLI</td><td>Researchers / authors</td><td>Scientific, cross-domain</td><td>Difficult</td><td>Partial</td><td>Partial</td></tr>
-    <tr><td>13</td><td><strong>SurveyX</strong></td><td>RG</td><td>Web interface</td><td>Researchers / authors</td><td>Cross-domain</td><td>Moderate</td><td>Partial</td><td>Partial</td></tr>
-    <tr><td>14</td><td><strong>SurveyForge</strong></td><td>RG</td><td>Python script</td><td>Researchers / authors</td><td>CS</td><td>Moderate</td><td>Partial</td><td>Partial</td></tr>
-    <tr><td>15</td><td><strong>SurveyGen</strong></td><td>RG</td><td>Python CLI</td><td>Researchers / authors</td><td>Cross-domain</td><td>Difficult</td><td>No</td><td>No</td></tr>
-    <tr><td>16</td><td><strong>AutoReviewGen</strong></td><td>RG</td><td>Windows GUI, CLI</td><td>Researchers / authors</td><td>Cross-domain</td><td>Difficult</td><td>Partial</td><td>Partial</td></tr>
-    <tr><td>17</td><td><strong>InteractiveSurvey</strong></td><td>RG</td><td>Interactive web</td><td>Researchers / authors</td><td>Cross-domain</td><td>Moderate</td><td>Yes</td><td>Partial</td></tr>
-    <tr><td>18</td><td><strong>SurveyGen-I</strong></td><td>RG</td><td>CLI</td><td>Researchers / authors</td><td>Cross-domain</td><td>Moderate</td><td>Yes</td><td>Partial</td></tr>
-    <tr><td>19</td><td><strong>ReviewCopilot</strong></td><td>SLR</td><td>Python CLI</td><td>SLR researchers</td><td>Cross-domain, tested in health sciences</td><td>Easy</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>11</td><td><strong>AutoSurvey</strong></td><td>RG</td><td>Python CLI</td><td>Researchers / authors</td><td>CS</td><td>Difficult</td><td>No</td><td>No</td></tr>
+    <tr><td>12</td><td><strong>auto_research</strong></td><td>RG</td><td>Python CLI</td><td>Researchers / authors</td><td>Scientific, cross-domain</td><td>Difficult</td><td>No</td><td>No</td></tr>
+    <tr><td>13</td><td><strong>SurveyX</strong></td><td>RG</td><td>Web interface</td><td>Researchers / authors</td><td>Cross-domain</td><td>Moderate</td><td>No</td><td>No</td></tr>
+    <tr><td>14</td><td><strong>SurveyForge</strong></td><td>RG</td><td>Python script</td><td>Researchers / authors</td><td>CS</td><td>Moderate</td><td>No</td><td>No</td></tr>
+    <tr><td>15</td><td><strong>SurveyGen</strong></td><td>RG</td><td>Python CLI</td><td>Researchers / authors</td><td>Cross-domain</td><td>Difficult</td><td>Yes</td><td>No</td></tr>
+    <tr><td>16</td><td><strong>AutoReviewGen</strong></td><td>RG</td><td>Windows GUI, CLI</td><td>Researchers / authors</td><td>Cross-domain</td><td>Difficult</td><td>Yes</td><td>No</td></tr>
+    <tr><td>17</td><td><strong>InteractiveSurvey</strong></td><td>RG</td><td>Interactive web</td><td>Researchers / authors</td><td>Cross-domain</td><td>Moderate</td><td>Yes</td><td>No</td></tr>
+    <tr><td>18</td><td><strong>SurveyGen-I</strong></td><td>RG</td><td>CLI</td><td>Researchers / authors</td><td>Cross-domain</td><td>Moderate</td><td>No</td><td>No</td></tr>
+    <tr><td>19</td><td><strong>ReviewCopilot</strong></td><td>SLR</td><td>Python CLI</td><td>SLR researchers</td><td>Cross-domain, tested in health sciences</td><td>Easy</td><td>Yes</td><td>No</td></tr>
   </tbody>
 </table>
-
              <a href="#intro" class="btn btn-primary mt-5" role="button">Go up</a>
   </div>
 
